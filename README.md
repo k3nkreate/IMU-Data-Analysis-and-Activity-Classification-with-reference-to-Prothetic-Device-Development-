@@ -1,0 +1,2 @@
+# IMU-Data-Analysis-and-Activity-Classification-with-reference-to-Prothetic-Device-Development-
+Analysis of IMU data of activities of four subjects, developing a global feature matrix through analysis, training and testing three classifiers (ANN, SVM, CNN) to identify activities performed by subjects. This was done to understand how prosthetics devices like the Blatchford Linx was developed, determining how this device identify activities.
